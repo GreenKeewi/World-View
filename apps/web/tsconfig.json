@@ -1,0 +1,28 @@
+{
+  "extends": "../../tsconfig.base.json",
+  "compilerOptions": {
+    "plugins": [
+      {
+        "name": "next"
+      }
+    ],
+    "baseUrl": ".",
+    "paths": {
+      "@/*": ["./*"],
+      "@world-view/ui": ["../../packages/ui/src/index.ts"],
+      "@world-view/ui/*": ["../../packages/ui/src/*"],
+      "@world-view/trpc": ["../../packages/trpc/src/index.ts"],
+      "@world-view/trpc/*": ["../../packages/trpc/src/*"],
+      "@world-view/db": ["../../packages/db/src/index.ts"],
+      "@world-view/db/*": ["../../packages/db/src/*"]
+    }
+  },
+  "include": [
+    "next-env.d.ts",
+    "**/*.ts",
+    "**/*.tsx",
+    ".next/types/**/*.ts",
+    ".next/dev/types/**/*.ts"
+  ],
+  "exclude": ["node_modules"]
+}

@@ -1,0 +1,14 @@
+{
+  "extends": "../../tsconfig.base.json",
+  "compilerOptions": {
+    "baseUrl": ".",
+    "paths": {
+      "@world-view/trpc": ["./src/index.ts"],
+      "@world-view/trpc/*": ["./src/*"],
+      "@world-view/db": ["../db/src/index.ts"],
+      "@world-view/db/*": ["../db/src/*"]
+    }
+  },
+  "include": ["src/**/*.ts"],
+  "exclude": ["node_modules"]
+}
